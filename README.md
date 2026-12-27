@@ -244,6 +244,7 @@ includes a readiness probe and an offline smoke test.
 | Python, sync or async | [Context manager](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/basic_openai.py) · [Synthetic cassettes](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/offline_cassette_builder.py) |
 | FastAPI, Flask, Django, unittest | [ASGI, WSGI and test helpers](https://github.com/Hoaiduc195/rhinotape/blob/master/docs/integrations.md) |
 | LangGraph, Instructor, Vercel AI SDK | [LangGraph agent](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/langgraph_agent.py) · [Offline extraction](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/offline_instructor.py) · [Node.js replay](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/vercel-ai-sdk/replay.test.mjs) |
+| OpenAI Agents SDK | [Replay a two-turn agent run with a local tool](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/offline_openai_agents.py) |
 | Custom HTTP clients | [Adapters and framework examples](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/framework_integrations.py) |
 | Retry and fallback tests | [Fault injection](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/chaos_and_new_episodes.py) · [Circuit breakers](https://github.com/Hoaiduc195/rhinotape/blob/master/examples/agent_circuit_breaker.py) |
 
